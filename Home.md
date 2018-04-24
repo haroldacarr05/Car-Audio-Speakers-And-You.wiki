@@ -1,4 +1,4 @@
-# ## ## Car Audio Speakers And You
+## Car Audio Speakers And You
 
 Anytime someone would like to make enhancements to your automobile or truck, you'll most likely find that motor vehicle audio speakers generally are your most economical advancement. A main cause for this's typically because the speakers are affordable and they're a simple product to set up on ones own.
 
